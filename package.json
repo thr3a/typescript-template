@@ -10,10 +10,10 @@
     "lint": "biome check --write ./src"
   },
   "dependencies": {
-    "@biomejs/biome": "^1.9.4",
-    "@types/node": "^24.3.0",
-    "tsx": "^4.20.4",
-    "typescript": "^5.9.2",
-    "vitest": "^3.2.4"
+    "@biomejs/biome": "^2.4.4",
+    "@types/node": "^25.3.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
   }
 }
